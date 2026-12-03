@@ -47,5 +47,6 @@ locals {
     "iij-katakai",
     "tj-nanami",
     "yas-nyan",
+    "kazubu",
   ]
 }
